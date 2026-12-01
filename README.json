@@ -324,8 +324,8 @@
             "id": 81244001,
             "language": "HTML",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T22:10:54Z",
-            "open_issues": 40,
+            "last_commit": "2026-12-01T04:48:55Z",
+            "open_issues": 41,
             "owner": "miguelperezcolom",
             "repo": "mateu",
             "stars": 56,
@@ -350,7 +350,7 @@
             "id": 157515802,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2019-01-21T10:10:39Z",
+            "last_commit": "2026-11-30T10:51:44Z",
             "open_issues": 0,
             "owner": "JonasTebben",
             "repo": "book-catalog",
@@ -472,7 +472,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:13:53.510Z",
+    "last_updated": "2026-12-01T09:35:56.795Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for the Micronaut JVM framework",
@@ -480,7 +480,7 @@
       "id": 172259740,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-16T12:54:07Z",
+      "last_commit": "2026-11-30T10:51:25Z",
       "open_issues": 0,
       "owner": "JonasTebben",
       "repo": "awesome-micronaut",
@@ -498,7 +498,7 @@
         "microservices"
       ]
     },
-    "original_repository_sha": "0fed9bccd9ef9b2e72ad4ae5d31619c0c02e0dc1",
+    "original_repository_sha": "663e13a682bfe413e59f0788b565457f1cba9942",
     "enhanced_repository": "enhansome/enhansome-micronaut",
     "enhanced_repository_description": null,
     "title": "Awesome Micronaut with stars"
