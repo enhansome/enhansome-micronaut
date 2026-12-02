@@ -324,11 +324,11 @@
             "id": 81244001,
             "language": "HTML",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T04:48:55Z",
-            "open_issues": 41,
+            "last_commit": "2026-12-02T15:51:30Z",
+            "open_issues": 54,
             "owner": "miguelperezcolom",
             "repo": "mateu",
-            "stars": 56,
+            "stars": 57,
             "topics": [
               "java",
               "mateu",
@@ -472,7 +472,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:35:56.795Z",
+    "last_updated": "2026-12-02T16:26:19.360Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for the Micronaut JVM framework",
